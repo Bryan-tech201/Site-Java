@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- =====================================================
+       GIGANTES DA TECNOLOGIA — JAVA
+       Projeto Prático — Tecnologias Web
+       ===================================================== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Java — Gigantes da Tecnologia</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Chart.js para gráficos interativos -->
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=HqqML0Ydoel_KcrmUCW8YMzDrpoR2KyQZ33D-3Hbs0TWa1PYgik36C46xoUzU4LCUi16-BxHZ7yI4g2XUY3oME1c0N0e9yoic8CtbgZqcY_4PEpNXAPfen9JCrtcLzWUINFE6CI1r7lNtdJUkxDhqexzMPQQUTEaFAT26zHmnGuEWnoUoETF04bBeejUQdShTUTTknvzG4-iYbX3g-1MwmarajtlswxfgXE9nRODIEVaY8nGFSdjTQvar4KoYWvbsS4CQV4Loo1e88aaRRTwCuZJ13jp3c7r509bdKRe-UJs9RFvSJ9LGOLbwPV39-gbDCywLRpWdIRVTrBXh6ZVUcMuBERWuaym2GJ7JCOe5XRHPd8aXQgOnq5eD1sbrxl976WQuK5AG44XZO494gO5NmIE6CDtGmA8isYmuEm4lYFrFBXA205VQ_7pY97FdNoKZbgN8yinCh4pf9a6x374KdzxvELR-T95WrUKz5lq7Q73G_jwbdLMDMyYzrg2JuBxpJ0uNyrHN5B2jsF3zw9XuQ5KKhAMCAlHerc5KusiYQ5LilpILL0NcwXMWAPbyJL4LRBjOZU9VCuHRzBi1DUZqO4lRu-cdS6pb1VtgSH1rBu3U3plGiW-HupFXyLpPE3TJx6F2LE7O98f1JPDaLNiDlIiUYJjCmWyiqLlV0xio7rQZ9vOnmgg3Br5mE1vJ-b7o5v41jzcKlOQafu-lwh4mke_wnc6EE6Q_T1dwVNOnmvzAxC9Vw1yAB7NxerItmPoUH5_LmCUjhI6dERk9OLNdz4uHwnFzGTNLiD92qHVTh1Mnl0kog2eXF6ImjqgyLwM85VUkfsA25-IcvvPXNB-Q1eX9haCbYCAhtDjHo7RvwF_oTbInasAKiT1LXSCO1i3i1WF4vhQOn4vSLJSy145lFuu7ym7uVKQuvHxRSrQ_PWdZXQBnrvp6HnZ5aGqzpcQp111CexA1XzQvZsrrBJ9cMCoFpMpZA0FGLi4rKLkrTaHRf_dzLpLjuYntJQSpOWvtxjzINO0URXDPhTsr-bA5tUSAigE-XOAocEKrIftp432hAvgJ672BZ1yT5x_WyNjng5nOBwdcFX5e6Cg9vVxMaOeCh8DslC7KoxWsuKSxCu5QT4rugB3OHlOOVsHl9Q7ku7a0yv8yo2T8Q26guiU0RwZ6r64uruh6FQFB8jv1AG0Km2bLb0Snx98tQck61k51v1jeJej5cUimReeFQrBuavC2DQUE7g0IJilIsAetYGFvud9tiW4euJgdCH3HncG3YJyjawyeQ3uHKqnUIMiw54kJPq_XW7-b9ZuIzPC69dTzuPSaLV3g2gjjauFAo_EfUP0StDIM6cVKCJYwg5BzSz6exnZ1MXCssag8nY-gFL7utimcFQAZGYpU-_Uzhhl8bHaJh1L0HBP_lYmwI1p8PrS8Y-cz-eH4jZ0w-O3w-kRiS3EXhTn5VJalf49K0uefKPQ3U8N-Js-B88xHwsHxIlYf9ZmRrr-_jEZbrSuu5CQy1t6iSM6hmfMbRAFVViGoNgWd8kLIF6sDmjX9NHSd_zalZCwWpcRaCotCmpdXSmBp-F_ZhkzW6PcSV-bJg2ZeLgQla7gaT_fa3_QKXYP2F6oi5jfwMHnGqfnEmRY1NaUV_iO-nqQgdbUJu1TwjFR73UgX_nT2_ZBH3F9Q6Rs3g" nonce="3c422f92f3e30cd92aa387a26f0e2904" charset="UTF-8"></script><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+
+  <!-- Highlight.js para syntax highlighting -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =====================================================
+       BARRA DE NAVEGAÇÃO FIXA
+       ===================================================== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <!-- Logo Java -->
+      <a href="#hero" class="nav-logo">
+        <img src="logo-java.png" alt="Logo Java" />
+        <h2><span>Java</span></h2>
+      </a>
+
+      <!-- Menu de navegação com âncoras -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#origem"      class="nav-link">Origem</a></li>
+        <li><a href="#fundamentos" class="nav-link">Fundamentos</a></li>
+        <li><a href="#jvm"         class="nav-link">JVM</a></li>
+        <li><a href="#frameworks"  class="nav-link">Frameworks</a></li>
+        <li><a href="#aplicacoes"  class="nav-link">Aplicações</a></li>
+        <li><a href="#evolucao"    class="nav-link">Evolução</a></li>
+      </ul>
+
+      <!-- Botão hambúrguer para mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- =====================================================
+       SEÇÃO HERO — TELA INICIAL
+       ===================================================== -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Gigantes da Tecnologia</div>
+      <img src="logo-java.png" alt="Java Logo" class="hero-logo" />
+      <h1 class="hero-title">
+        A Linguagem que<br />
+        <span class="highlight">Mudou o Mundo</span>
+      </h1>
+      <p class="hero-subtitle">
+        Criada em 1991, Java tornou-se uma das linguagens mais influentes da história da computação —
+        presente em bilhões de dispositivos, do celular ao servidor bancário.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-number">30+</span>
+          <span class="stat-label">Anos de história</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">3 bi+</span>
+          <span class="stat-label">Dispositivos com Java</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">#1</span>
+          <span class="stat-label">Linguagem empresarial</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number">21+</span>
+          <span class="stat-label">Versões lançadas</span>
+        </div>
+      </div>
+      <a href="#origem" class="btn-primary">Explorar →</a>
+    </div>
+    <!-- Partículas decorativas -->
+    <div class="hero-particles">
+      <span class="particle p1">{ }</span>
+      <span class="particle p2">class</span>
+      <span class="particle p3">JVM</span>
+      <span class="particle p4">OOP</span>
+      <span class="particle p5">public</span>
+      <span class="particle p6">static</span>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       SEÇÃO 1 — ORIGEM
+       ===================================================== -->
+  <section id="origem" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01</span>
+        <h2 class="section-title">Origem da Linguagem Java</h2>
+        <p class="section-subtitle">Quem criou, em que ano e qual era o objetivo inicial</p>
+      </div>
+
+      <!-- Cards de criadores -->
+      <div class="creators-grid">
+        <div class="creator-card">
+          <img src="james-gosling-foto.jpg" alt="James Gosling" class="creator-photo" />
+          <h3>James Gosling</h3>
+          <p class="creator-role">Criador Principal — "Pai do Java"</p>
+          <p>Engenheiro canadense da Sun Microsystems, responsável pela arquitetura e implementação original da linguagem. Gosling é considerado o maior gênio do projeto.</p>
+        </div>
+<div class="creator-card creator-card--secondary">
+          <img src="foto-mike-sheridan.png" alt="Mike Sheridan" class="creator-photo" />
+          <h3>Mike Sheridan</h3>
+          <p class="creator-role">Co-fundador do Projeto Green</p>
+          <p>Responsável pela visão de negócios e estratégia do projeto. Ajudou a definir os objetivos comerciais da nova linguagem para dispositivos eletrônicos.</p>
+        </div>
+        <div class="creator-card creator-card--secondary">
+          <img src="foto-patrick-naughton.jpg" alt="Patrick Naughton" class="creator-photo" />
+          <h3>Patrick Naughton</h3>
+          <p class="creator-role">Co-fundador do Projeto Green</p>
+          <p>Engenheiro que liderou a equipe técnica junto a Gosling. Contribuiu para a definição da portabilidade como princípio fundamental da linguagem.</p>
+        </div>
+      </div>
+
+      <!-- Linha do tempo -->
+      <div class="timeline-section">
+        <h3 class="subsection-title">Linha do Tempo Histórica</h3>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">1991</div>
+            <div class="timeline-content">
+              <h4>Projeto Green</h4>
+              <p>James Gosling, Mike Sheridan e Patrick Naughton iniciam o <strong>Projeto Green</strong> na Sun Microsystems. O objetivo era criar uma linguagem para dispositivos eletrônicos de consumo, como televisões e eletrodomésticos. A linguagem foi inicialmente chamada de <strong>Oak</strong> (carvalho), nome inspirado em uma árvore que Gosling via pela janela do escritório.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">1993</div>
+            <div class="timeline-content">
+              <h4>A Virada para a Web</h4>
+              <p>O NCSA lança o <strong>Mosaic 1.0</strong>, o primeiro navegador gráfico para a Web. A equipe do Projeto Green enxerga uma oportunidade enorme: usar a linguagem para tornar páginas web interativas. O nome <strong>Oak</strong> já estava registrado por outra empresa, então o nome <strong>Java</strong> foi escolhido — inspirado no café da ilha de Java, na Indonésia, que a equipe consumia na cafeteria local.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot timeline-dot--highlight"></div>
+            <div class="timeline-year">1995</div>
+            <div class="timeline-content">
+              <h4> Lançamento Oficial</h4>
+              <p>Em <strong>23 de maio de 1995</strong>, a Sun Microsystems anuncia oficialmente o Java 1.0 na conferência SunWorld. O slogan histórico <em>"Write Once, Run Anywhere"</em> (Escreva uma vez, execute em qualquer lugar) é apresentado ao mundo. O Netscape Navigator anuncia suporte ao Java, e a linguagem explode em popularidade.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">1997</div>
+            <div class="timeline-content">
+              <h4>Java Community Process (JCP)</h4>
+              <p>A Sun cria o <strong>Java Community Process</strong>, permitindo que a comunidade participe da evolução da linguagem. O Java se expande para três plataformas: <strong>J2SE</strong> (Standard Edition), <strong>J2EE</strong> (Enterprise Edition) e <strong>J2ME</strong> (Micro Edition).</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">2009</div>
+            <div class="timeline-content">
+              <h4>Oracle adquire a Sun Microsystems</h4>
+              <p>A Oracle Corporation compra a Sun Microsystems por <strong>US$ 7,4 bilhões</strong> e passa a controlar o Java. A aquisição gera debates sobre o futuro da linguagem, mas o Java continua evoluindo ativamente.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-year">2017</div>
+            <div class="timeline-content">
+              <h4>Novo Ciclo de Lançamentos</h4>
+              <p>A Oracle adota um ciclo de lançamentos de <strong>6 em 6 meses</strong>, com versões LTS (Long-Term Support) a cada 2 anos. Isso acelera drasticamente a evolução da linguagem e mantém Java competitivo frente a linguagens modernas.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot timeline-dot--highlight"></div>
+            <div class="timeline-year">2024–25</div>
+            <div class="timeline-content">
+              <h4>Java 21 & 25 LTS — Era Moderna</h4>
+              <p>Java 21 (LTS) traz <strong>Virtual Threads</strong>, <strong>Record Patterns</strong> e melhorias massivas de performance. Java 25 (LTS previsto para 2025) consolida o projeto Loom e Valhalla, tornando Java ainda mais eficiente para sistemas de alta concorrência e cloud-native.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Características principais -->
+      <div class="features-grid">
+        <h3 class="subsection-title" style="grid-column: 1/-1">Pilares da Linguagem Java</h3>
+        <div class="feature-card">
+          <div class="feature-icon">🌐</div>
+          <h4>Portabilidade</h4>
+          <p>"Write Once, Run Anywhere" — o bytecode Java roda em qualquer sistema com uma JVM instalada.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h4>Segurança</h4>
+          <p>Gerenciamento automático de memória, sandbox de execução e ausência de ponteiros diretos.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📦</div>
+          <h4>Orientação a Objetos</h4>
+          <p>Tudo em Java é um objeto. Herança, polimorfismo, encapsulamento e abstração são nativos.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h4>Alta Performance</h4>
+          <p>O compilador JIT (Just-In-Time) otimiza o bytecode em tempo de execução para máxima velocidade.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔄</div>
+          <h4>Multithreading</h4>
+          <p>Suporte nativo a múltiplas threads de execução simultâneas, essencial para sistemas modernos.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏗️</div>
+          <h4>Robusto</h4>
+          <p>Tipagem forte, verificação em tempo de compilação e tratamento de exceções tornam o código confiável.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       SEÇÃO 2 — FUNDAMENTOS (GUIA DE CÓDIGO)
+       ===================================================== -->
+  <section id="fundamentos" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02</span>
+        <h2 class="section-title">Guia de Fundamentos</h2>
+        <p class="section-subtitle">Sintaxe essencial com exemplos de código comentados</p>
+      </div>
+
+      <!-- Tabs de navegação entre tópicos de código -->
+      <div class="code-tabs">
+        <button class="tab-btn active" data-tab="variaveis">Variáveis</button>
+        <button class="tab-btn" data-tab="condicionais">Condicionais</button>
+        <button class="tab-btn" data-tab="loops">Loops</button>
+        <button class="tab-btn" data-tab="arrays">Arrays e Matrizes</button>
+      </div>
+
+      <!-- ── TAB: VARIÁVEIS ── -->
+      <div class="tab-content active" id="tab-variaveis">
+        <div class="code-section">
+          <div class="code-explanation">
+            <h3>Declaração de Variáveis</h3>
+            <p>Em Java, toda variável possui um <strong>tipo estático</strong> declarado explicitamente. O compilador verifica os tipos em tempo de compilação, evitando erros em tempo de execução. Os tipos primitivos são os blocos fundamentais de dados.</p>
+            <div class="type-table">
+              <table>
+                <thead>
+                  <tr><th>Tipo</th><th>Tamanho</th><th>Exemplo de Valor</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>int</code></td><td>32 bits</td><td>42, -100, 0</td></tr>
+                  <tr><td><code>double</code></td><td>64 bits</td><td>3.14, -0.5</td></tr>
+                  <tr><td><code>boolean</code></td><td>1 bit</td><td>true, false</td></tr>
+                  <tr><td><code>char</code></td><td>16 bits</td><td>'A', 'z'</td></tr>
+                  <tr><td><code>String</code></td><td>variável</td><td>"Olá, Mundo!"</td></tr>
+                  <tr><td><code>long</code></td><td>64 bits</td><td>9999999999L</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="code-block-wrapper">
+            <div class="code-header">
+              <span class="code-lang">Java</span>
+              <span class="code-filename">Variaveis.java</span>
+            </div>
+            <pre><code class="language-java">
+// ============================================
+// DECLARAÇÃO DE VARIÁVEIS EM JAVA
+// ============================================
+
+public class Variaveis {
+    public static void main(String[] args) {
+
+        // --- TIPOS PRIMITIVOS ---
+        // Números inteiros
+        int idade = 20;
+        long populacaoMundial = 8000000000L; // 'L' indica long
+
+        // Números decimais
+        double preco = 29.99;
+        float temperatura = 36.5f;           // 'f' indica float
+
+        // Texto e caractere
+        String nome = "Java";
+        char inicial = 'J';
+
+        // Lógico (verdadeiro/falso)
+        boolean linguagemModerna = true;
+
+        // --- CONSTANTES (final) ---
+        // 'final' impede que o valor seja alterado
+        final double PI = 3.14159265;
+        final int ANO_CRIACAO = 1995;
+
+        // --- INFERÊNCIA DE TIPO (Java 10+) ---
+        // 'var' deixa o compilador deduzir o tipo
+        var mensagem = "Olá, Mundo!"; // String inferida
+        var numero   = 42;            // int inferido
+
+        // --- EXIBINDO VALORES ---
+        System.out.println("Nome: " + nome);
+        System.out.println("Idade: " + idade);
+        System.out.println("Preço: R$ " + preco);
+        System.out.println("Moderno? " + linguagemModerna);
+        System.out.println("Criado em: " + ANO_CRIACAO);
+        System.out.println(mensagem);
+    }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+
+<!-- ── TAB: CONDICIONAIS ── -->
+      <div class="tab-content" id="tab-condicionais">
+        <div class="code-section">
+          <div class="code-explanation">
+            <h3>Estruturas Condicionais</h3>
+            <p>As estruturas condicionais permitem que o programa tome <strong>decisões</strong> com base em condições lógicas. Java oferece <code>if/else</code>, <code>else if</code>, <code>switch</code> e o operador ternário para diferentes cenários de decisão.</p>
+            <div class="type-table">
+              <table>
+                <thead>
+                  <tr><th>Estrutura</th><th>Sintaxe</th><th>Exemplo de Uso</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>if/else</code></td><td>if (condição) { } else { }</td><td>Verificação simples</td></tr>
+                  <tr><td><code>else if</code></td><td>if ... else if ... else</td><td>Múltiplas condições</td></tr>
+                  <tr><td><code>switch</code></td><td>switch(val) { case: ... }</td><td>Múltiplos casos</td></tr>
+                  <tr><td><code>switch (→)</code></td><td>case 1 -> valor</td><td>Java 14+ (retorna)</td></tr>
+                  <tr><td><code>ternário</code></td><td>cond ? true : false</td><td>Valor direto</td></tr>
+                  <tr><td><code>lógicos</code></td><td>(&& || !) </td><td>Condições compostas</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="code-block-wrapper">
+            <div class="code-header">
+              <span class="code-lang">Java</span>
+              <span class="code-filename">Condicionais.java</span>
+            </div>
+            <pre><code class="language-java">
+// ============================================
+// ESTRUTURAS CONDICIONAIS EM JAVA
+// ============================================
+
+public class Condicionais {
+    public static void main(String[] args) {
+
+        int nota = 75;
+
+        // --- IF / ELSE IF / ELSE ---
+        // Verifica condições em sequência
+        if (nota >= 90) {
+            System.out.println("Conceito: A — Excelente!");
+        } else if (nota >= 75) {
+            System.out.println("Conceito: B — Bom!");
+        } else if (nota >= 60) {
+            System.out.println("Conceito: C — Regular");
+        } else {
+            System.out.println("Conceito: D — Reprovado");
+        }
+        // Saída: Conceito: B — Bom!
+
+        // --- OPERADOR TERNÁRIO ---
+        // Forma compacta: (condição) ? valorSeTrueue : valorSeFalse
+        String resultado = (nota >= 60) ? "Aprovado" : "Reprovado";
+        System.out.println("Situação: " + resultado);
+
+        // --- SWITCH TRADICIONAL ---
+        int diaSemana = 3;
+        switch (diaSemana) {
+            case 1: System.out.println("Segunda-feira"); break;
+            case 2: System.out.println("Terça-feira");   break;
+            case 3: System.out.println("Quarta-feira");  break;
+            case 4: System.out.println("Quinta-feira");  break;
+            case 5: System.out.println("Sexta-feira");   break;
+            default: System.out.println("Final de semana");
+        }
+
+        // --- SWITCH EXPRESSION (Java 14+) ---
+        // Mais moderno, sem 'break', retorna valor diretamente
+        String dia = switch (diaSemana) {
+            case 1 -> "Segunda-feira";
+            case 2 -> "Terça-feira";
+            case 3 -> "Quarta-feira";
+            case 4 -> "Quinta-feira";
+            case 5 -> "Sexta-feira";
+            default -> "Final de semana";
+        };
+        System.out.println("Hoje é: " + dia);
+
+        // --- CONDIÇÕES COMPOSTAS ---
+        int idade = 20;
+        boolean temCNH = true;
+
+        // && = E lógico | || = OU lógico | ! = NÃO lógico
+        if (idade >= 18 && temCNH) {
+            System.out.println("Pode dirigir!");
+        }
+    }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── TAB: LOOPS ── -->
+      <div class="tab-content" id="tab-loops">
+        <div class="code-section">
+          <div class="code-explanation">
+            <h3>Estruturas de Repetição (Loops)</h3>
+            <p>Os laços permitem <strong>repetir blocos de código</strong> enquanto uma condição for verdadeira. Java oferece quatro tipos: <code>for</code>, <code>while</code>, <code>do-while</code> e o <code>for-each</code> (enhanced for), cada um adequado para diferentes situações.</p>
+            <div class="loop-comparison">
+              <div class="loop-item">
+                <strong>for</strong>
+                <span>Quando se sabe o número de repetições</span>
+              </div>
+              <div class="loop-item">
+                <strong>while</strong>
+                <span>Quando a condição é verificada antes</span>
+              </div>
+              <div class="loop-item">
+                <strong>do-while</strong>
+                <span>Executa ao menos uma vez</span>
+              </div>
+              <div class="loop-item">
+                <strong>for-each</strong>
+                <span>Para percorrer coleções e arrays</span>
+              </div>
+            </div>
+          </div>
+          <div class="code-block-wrapper">
+            <div class="code-header">
+              <span class="code-lang">Java</span>
+              <span class="code-filename">Loops.java</span>
+            </div>
+            <pre><code class="language-java">
+// ============================================
+// ESTRUTURAS DE REPETIÇÃO EM JAVA
+// ============================================
+
+public class Loops {
+    public static void main(String[] args) {
+
+        // --- FOR CLÁSSICO ---
+        // Estrutura: for (início; condição; incremento)
+        System.out.println("=== Tabuada do 5 ===");
+        for (int i = 1; i <= 10; i++) {
+            System.out.println("5 x " + i + " = " + (5 * i));
+        }
+
+        // --- WHILE ---
+        // Repete enquanto a condição for verdadeira
+        System.out.println("\n=== Contagem Regressiva ===");
+        int contador = 5;
+        while (contador > 0) {
+            System.out.println(contador + "...");
+            contador--; // decrementa 1 a cada iteração
+        }
+        System.out.println("Lançamento! 🚀");
+
+        // --- DO-WHILE ---
+        // Garante ao menos UMA execução antes de checar
+        System.out.println("\n=== Soma até 100 ===");
+        int soma = 0;
+        int numero = 1;
+        do {
+            soma += numero; // soma = soma + numero
+            numero++;
+        } while (soma < 100);
+        System.out.println("Soma chegou a: " + soma);
+        System.out.println("Último número adicionado: " + (numero - 1));
+
+        // --- FOR-EACH (Enhanced For) ---
+        // Percorre cada elemento de um array automaticamente
+        String[] linguagens = {"Java", "Python", "C++", "JavaScript"};
+        System.out.println("\n=== Linguagens Populares ===");
+        for (String lang : linguagens) {
+            System.out.println("→ " + lang);
+        }
+
+        // --- BREAK e CONTINUE ---
+        System.out.println("\n=== Números pares até 20 ===");
+        for (int i = 1; i <= 20; i++) {
+            if (i % 2 != 0) continue; // pula ímpares
+            if (i > 15) break;        // para no 16
+            System.out.print(i + " ");
+        }
+        System.out.println();
+    }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── TAB: ARRAYS ── -->
+      <div class="tab-content" id="tab-arrays">
+        <div class="code-section">
+          <div class="code-explanation">
+            <h3>Vetores e Matrizes (Arrays)</h3>
+            <p>Arrays em Java são <strong>estruturas de dados</strong> que armazenam múltiplos valores do mesmo tipo em posições indexadas. Um vetor é unidimensional (1D) e uma matriz é bidimensional (2D). Os índices começam sempre em <code>0</code>.</p>
+            <div class="array-visual">
+              <div class="array-label">Vetor (Array 1D) — índices de 0 a 4:</div>
+              <div class="array-boxes">
+                <div class="array-box"><span class="idx">0</span>10</div>
+                <div class="array-box"><span class="idx">1</span>20</div>
+                <div class="array-box"><span class="idx">2</span>30</div>
+                <div class="array-box"><span class="idx">3</span>40</div>
+                <div class="array-box"><span class="idx">4</span>50</div>
+              </div>
+            </div>
+          </div>
+          <div class="code-block-wrapper">
+            <div class="code-header">
+              <span class="code-lang">Java</span>
+              <span class="code-filename">ArraysMatrizes.java</span>
+            </div>
+            <pre><code class="language-java">
+// ============================================
+// VETORES E MATRIZES EM JAVA
+// ============================================
+
+public class ArraysMatrizes {
+    public static void main(String[] args) {
+
+        // --- VETOR (Array 1D) ---
+        // Declaração e inicialização direta
+        int[] notas = {85, 92, 78, 95, 88};
+
+        // Acessando elementos pelo índice (começa em 0)
+        System.out.println("Primeira nota: " + notas[0]); // 85
+        System.out.println("Última nota:   " + notas[4]); // 88
+        System.out.println("Total de notas: " + notas.length); // 5
+
+        // Percorrendo o vetor com for-each
+        int soma = 0;
+        for (int nota : notas) {
+            soma += nota;
+        }
+        double media = (double) soma / notas.length;
+        System.out.printf("Média da turma: %.2f%n", media);
+
+        // --- DECLARAÇÃO ALTERNATIVA ---
+        // Cria array vazio de 5 posições, depois preenche
+        String[] alunos = new String[3];
+        alunos[0] = "Ana";
+        alunos[1] = "Bruno";
+        alunos[2] = "Carlos";
+
+        // --- MATRIZ (Array 2D) ---
+        // Tabela 3x3 — 3 linhas e 3 colunas
+        int[][] matriz = {
+            {1, 2, 3},   // linha 0
+            {4, 5, 6},   // linha 1
+            {7, 8, 9}    // linha 2
+        };
+
+        // Acessando elemento: matriz[linha][coluna]
+        System.out.println("\nElemento [1][2]: " + matriz[1][2]); // 6
+
+        // Percorrendo a matriz com for aninhado
+        System.out.println("\n=== Matriz 3x3 ===");
+        for (int linha = 0; linha < matriz.length; linha++) {
+            for (int col = 0; col < matriz[linha].length; col++) {
+                System.out.printf("%3d", matriz[linha][col]);
+            }
+            System.out.println(); // quebra de linha
+        }
+
+        // --- ARRAYS COM java.util.Arrays ---
+        java.util.Arrays.sort(notas); // ordena em ordem crescente
+        System.out.println("\nNotas ordenadas:");
+        System.out.println(java.util.Arrays.toString(notas));
+        // Saída: [78, 85, 88, 92, 95]
+    }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================
+       SEÇÃO 3 — JVM (MÁQUINA VIRTUAL JAVA)
+       ===================================================== -->
+  <section id="jvm" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03</span>
+        <h2 class="section-title">A JVM — Máquina Virtual Java</h2>
+        <p class="section-subtitle">O coração da portabilidade: como o Java executa em qualquer plataforma</p>
+      </div>
+
+      <div class="jvm-layout">
+        <div class="jvm-text">
+          <h3>O que é a JVM?</h3>
+          <p>A <strong>Java Virtual Machine (JVM)</strong> é o componente central que garante o princípio "Write Once, Run Anywhere". Ela funciona como uma camada de abstração entre o código Java compilado e o sistema operacional real, interpretando e executando o <strong>bytecode</strong> Java.</p>
+
+          <h3>O Processo de Compilação</h3>
+          <div class="compile-flow">
+            <div class="flow-step">
+              <div class="flow-icon">📝</div>
+              <div class="flow-label">Código Fonte<br/><code>.java</code></div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+              <div class="flow-icon">⚙️</div>
+              <div class="flow-label">Compilador<br/><code>javac</code></div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step">
+              <div class="flow-icon">📦</div>
+              <div class="flow-label">Bytecode<br/><code>.class</code></div>
+            </div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-step flow-step--highlight">
+              <div class="flow-icon">🖥️</div>
+              <div class="flow-label">JVM<br/>(qualquer SO)</div>
+            </div>
+          </div>
+
+          <h3>Componentes da JVM</h3>
+          <div class="jvm-components">
+            <div class="jvm-component">
+              <h4>🔄 Class Loader</h4>
+              <p>Carrega os arquivos <code>.class</code> (bytecode) para a memória da JVM no momento em que são necessários.</p>
+            </div>
+            <div class="jvm-component">
+              <h4>💾 Runtime Data Areas</h4>
+              <p>Áreas de memória: <strong>Heap</strong> (objetos), <strong>Stack</strong> (chamadas de método), <strong>Method Area</strong> (metadados de classes).</p>
+            </div>
+            <div class="jvm-component">
+              <h4>⚡ Execution Engine</h4>
+              <p>Contém o <strong>Interpreter</strong> e o <strong>JIT Compiler</strong> (Just-In-Time), que converte bytecode em código nativo para máxima performance.</p>
+            </div>
+            <div class="jvm-component">
+              <h4>🗑️ Garbage Collector</h4>
+              <p>Gerencia automaticamente a memória, liberando objetos que não são mais referenciados — eliminando vazamentos de memória.</p>
+            </div>
+          </div>
+        </div>
+<div class="jvm-image">
+          <div class="jvm-diagram">
+            <div class="diagram-title">Arquitetura da JVM</div>
+            
+            <div class="diagram-row">
+              <div class="diagram-box diagram-box--input">
+                <span class="box-icon">📝</span>
+                <span class="box-text">Java Bytecode<br/><code>.class</code></span>
+              </div>
+              <div class="diagram-arrow">⬇</div>
+            </div>
+            
+            <div class="diagram-row">
+              <div class="diagram-box diagram-box--loader">
+                <span class="box-icon">📦</span>
+                <span class="box-text">Class Loader</span>
+              </div>
+              <div class="diagram-arrow">⬇</div>
+            </div>
+            
+            <div class="diagram-row">
+              <div class="diagram-box diagram-box--runtime">
+                <span class="box-icon">💾</span>
+                <span class="box-text">Runtime Data Areas</span>
+                <div class="sub-boxes">
+                  <span>Method Area</span>
+                  <span>Heap</span>
+                  <span>Stack</span>
+                  <span>PC Registers</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="diagram-row">
+              <div class="diagram-box diagram-box--engine">
+                <span class="box-icon">⚙️</span>
+                <span class="box-text">Execution Engine</span>
+                <div class="sub-boxes">
+                  <span>Interpreter</span>
+                  <span>JIT Compiler</span>
+                </div>
+              </div>
+              <div class="diagram-arrow">⬇</div>
+            </div>
+            
+            <div class="diagram-row">
+              <div class="diagram-box diagram-box--native">
+                <span class="box-icon">🖥️</span>
+                <span class="box-text">Native Interface</span>
+                <div class="sub-boxes">
+                  <span>JNI</span>
+                  <span>Native Methods</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="diagram-row">
+              <div class="diagram-box diagram-box--os">
+                <span class="box-icon">🌐</span>
+                <span class="box-text">Sistema Operacional</span>
+              </div>
+            </div>
+          </div>
+          <p class="img-caption">Fluxo de execução do bytecode na JVM</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       SEÇÃO 4 — FRAMEWORKS
+       ===================================================== -->
+  <section id="frameworks" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04</span>
+        <h2 class="section-title">Principais Frameworks Java</h2>
+        <p class="section-subtitle">As ferramentas que potencializam o desenvolvimento com Java</p>
+      </div>
+
+      <!-- Gráfico de popularidade dos frameworks -->
+      <div class="chart-container">
+        <div class="features-grid"></div>
+        <h3 class="subsection-title">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤPopularidade dos Frameworks (2024)</h3>
+        <canvas id="frameworkChart" height="120"></canvas>
+      </div>
+
+      <!-- Cards de frameworks -->
+      <div class="frameworks-grid">
+
+        <!-- Spring Boot -->
+        <div class="framework-card framework-card--featured">
+          <div class="fw-header">
+            <img src="foto-spring-boot.png" alt="Spring" class="fw-logo" />
+            <div>
+              <h3>Spring Boot</h3>
+              <span class="fw-badge">Mais Popular</span>
+            </div>
+          </div>
+          <p>O framework mais utilizado no ecossistema Java. O <strong>Spring Boot</strong> simplifica a criação de aplicações prontas para produção com configuração mínima. Baseado no Spring Framework, ele oferece auto-configuração, servidor embutido (Tomcat/Jetty) e um ecossistema completo.</p>
+          <div class="fw-features">
+            <span>REST APIs</span>
+            <span>Microserviços</span>
+            <span>Injeção de Dependência</span>
+            <span>Spring Security</span>
+            <span>Spring Data JPA</span>
+          </div>
+          <div class="fw-use">
+            <strong>Usado por:</strong> Netflix, Amazon, LinkedIn, Alibaba
+          </div>
+          <a href="https://spring.io/projects/spring-boot" target="_blank" class="fw-link">Documentação Oficial →</a>
+        </div>
+
+        <!-- Hibernate -->
+        <div class="framework-card">
+          <div class="fw-header">
+            <div class="fw-icon">🗄️</div>
+            <div>
+              <h3>Hibernate / JPA</h3>
+              <span class="fw-badge fw-badge--blue">ORM</span>
+            </div>
+          </div>
+          <p>Framework de <strong>mapeamento objeto-relacional (ORM)</strong>. Permite trabalhar com banco de dados usando objetos Java, sem escrever SQL manualmente. O Hibernate implementa a especificação JPA (Jakarta Persistence API).</p>
+          <div class="fw-features">
+            <span>ORM</span>
+            <span>Lazy Loading</span>
+            <span>Cache</span>
+            <span>HQL</span>
+          </div>
+          <a href="https://hibernate.org/" target="_blank" class="fw-link">Documentação Oficial →</a>
+        </div>
+
+<!-- Quarkus -->
+        <div class="framework-card">
+          <div class="fw-header">
+            <img src="foto-quarkus.png" alt="Quarkus" class="fw-logo" />
+            <div>
+              <h3>Quarkus</h3>
+              <span class="fw-badge fw-badge--red">Cloud Native</span>
+            </div>
+          </div>
+          <p>Framework moderno da Red Hat otimizado para <strong>containers e Kubernetes</strong>. Oferece tempo de inicialização extremamente rápido (milissegundos) e baixo consumo de memória, ideal para microsserviços em nuvem.</p>
+          <div class="fw-features">
+            <span>GraalVM</span>
+            <span>Kubernetes</span>
+            <span>Native Image</span>
+            <span>Reactive</span>
+          </div>
+          <a href="https://quarkus.io/" target="_blank" class="fw-link">Documentação Oficial →</a>
+        </div>
+
+<!-- Micronaut -->
+        <div class="framework-card">
+          <div class="fw-header">
+            <img src="foto-micronaut.png" alt="Micronaut" class="fw-logo" />
+            <div>
+              <h3>Micronaut</h3>
+              <span class="fw-badge fw-badge--purple">Serverless</span>
+            </div>
+          </div>
+          <p>Framework inovador que processa injeção de dependência em <strong>tempo de compilação</strong> (não em runtime), resultando em aplicações com startup ultra-rápido e menor uso de memória. Ideal para funções serverless.</p>
+          <div class="fw-features">
+            <span>Serverless</span>
+            <span>AWS Lambda</span>
+            <span>Compile-time DI</span>
+            <span>GraalVM</span>
+          </div>
+          <a href="https://micronaut.io/" target="_blank" class="fw-link">Documentação Oficial →</a>
+        </div>
+
+<!-- Jakarta EE -->
+        <div class="framework-card">
+          <div class="fw-header">
+            <img src="foto-jakartaee.png" alt="Jakarta EE" class="fw-logo" />
+            <div>
+              <h3>Jakarta EE</h3>
+              <span class="fw-badge fw-badge--orange">Enterprise</span>
+            </div>
+          </div>
+          <p>Sucessor do Java EE, mantido pela Eclipse Foundation. É a especificação padrão para <strong>aplicações empresariais</strong> Java, cobrindo desde servidores de aplicação até serviços web, mensageria e persistência.</p>
+          <div class="fw-features">
+            <span>EJB</span>
+            <span>CDI</span>
+            <span>JAX-RS</span>
+            <span>JMS</span>
+          </div>
+          <a href="https://jakarta.ee/" target="_blank" class="fw-link">Documentação Oficial →</a>
+        </div>
+
+        <!-- Apache Maven / Gradle -->
+        <div class="framework-card">
+          <div class="fw-header">
+            <div class="fw-icon">🛠️</div>
+            <div>
+              <h3>Maven &amp; Gradle</h3>
+              <span class="fw-badge fw-badge--gray">Build Tools</span>
+            </div>
+          </div>
+          <p>Ferramentas de <strong>automação de build</strong> e gerenciamento de dependências. O Maven usa arquivos XML (<code>pom.xml</code>) enquanto o Gradle usa Groovy/Kotlin DSL. Ambos são essenciais no ecossistema Java moderno.</p>
+          <div class="fw-features">
+            <span>Dependências</span>
+            <span>Build</span>
+            <span>Testes</span>
+            <span>Deploy</span>
+          </div>
+          <a href="https://maven.apache.org/" target="_blank" class="fw-link">Documentação Maven →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       SEÇÃO 5 — APLICAÇÕES
+       ===================================================== -->
+  <section id="aplicacoes" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05</span>
+        <h2 class="section-title">Onde Java é Usado Hoje?</h2>
+        <p class="section-subtitle">Da palma da mão aos maiores data centers do planeta</p>
+      </div>
+
+      <!-- Gráfico de uso por setor -->
+      <div class="chart-container chart-container--dark">
+        <h3 class="subsection-title">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤDistribuição de Uso por Setor (2024)</h3>
+        <div class="charts-row">
+          <canvas id="usageChart" height="130"></canvas>
+        </div>
+      </div>
+
+      <!-- Cards de aplicações -->
+      <div class="applications-grid">
+
+<div class="app-card">
+          <div class="app-img app-img--placeholder app-img--mobile">
+            <span>📱</span>
+          </div>
+          <div class="app-content">
+            <div class="app-icon">📱</div>
+            <h3>Desenvolvimento Android</h3>
+            <p>Java foi a linguagem oficial do Android por mais de uma década. Bilhões de aplicativos Android foram escritos em Java, incluindo apps do Google, Facebook e WhatsApp. Hoje divide espaço com Kotlin, mas o legado Java é imenso.</p>
+            <div class="app-examples">
+              <span>Google Maps</span>
+              <span>Gmail</span>
+              <span>WhatsApp</span>
+            </div>
+          </div>
+        </div>
+
+<div class="app-card">
+          <div class="app-img app-img--placeholder app-img--finance">
+            <span>🏦</span>
+          </div>
+          <div class="app-content">
+            <div class="app-icon">🏦</div>
+            <h3>Setor Financeiro</h3>
+            <p>Os maiores bancos e instituições financeiras do mundo usam Java em seus sistemas centrais. A robustez, segurança e alta performance do Java o tornam ideal para processar milhões de transações por segundo com confiabilidade máxima.</p>
+            <div class="app-examples">
+              <span>Goldman Sachs</span>
+              <span>JPMorgan</span>
+              <span>Nubank</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <div class="app-img app-img--placeholder app-img--web">
+            <span>🌐</span>
+          </div>
+          <div class="app-content">
+            <div class="app-icon">🌐</div>
+            <h3>Aplicações Web &amp; Backend</h3>
+            <p>Java domina o desenvolvimento backend empresarial. Plataformas como LinkedIn, Netflix e Amazon usam Java (com Spring Boot) para construir APIs e microsserviços que atendem centenas de milhões de usuários simultaneamente.</p>
+            <div class="app-examples">
+              <span>Netflix</span>
+              <span>LinkedIn</span>
+              <span>Amazon</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <div class="app-img app-img--placeholder app-img--bigdata">
+            <span>📊</span>
+          </div>
+          <div class="app-content">
+            <div class="app-icon">📊</div>
+            <h3>Big Data &amp; IA</h3>
+            <p>As principais ferramentas de Big Data são escritas em Java: <strong>Apache Hadoop</strong>, <strong>Apache Spark</strong> e <strong>Apache Kafka</strong>. O framework <strong>Deeplearning4j</strong> permite Machine Learning nativo em Java.</p>
+            <div class="app-examples">
+              <span>Apache Hadoop</span>
+              <span>Apache Spark</span>
+              <span>Apache Kafka</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <div class="app-img app-img--placeholder app-img--games">
+            <span>🎮</span>
+          </div>
+          <div class="app-content">
+            <div class="app-icon">🎮</div>
+            <h3>Jogos &amp; Entretenimento</h3>
+            <p>O <strong>Minecraft</strong>, um dos jogos mais vendidos da história com mais de 238 milhões de cópias, foi originalmente desenvolvido em Java por Markus "Notch" Persson. A engine LibGDX também permite criar jogos multiplataforma em Java.</p>
+            <div class="app-examples">
+              <span>Minecraft</span>
+              <span>LibGDX</span>
+              <span>jMonkeyEngine</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <div class="app-img app-img--placeholder app-img--iot">
+            <span>🏠</span>
+          </div>
+          <div class="app-content">
+            <div class="app-icon">🏠</div>
+            <h3>IoT &amp; Sistemas Embarcados</h3>
+            <p>Java retorna às suas origens com a Internet das Coisas. A plataforma <strong>Java ME</strong> e o projeto <strong>Eclipse IoT</strong> permitem que Java rode em dispositivos de baixo consumo, sensores industriais e automação residencial.</p>
+            <div class="app-examples">
+              <span>Smart Home</span>
+              <span>Indústria 4.0</span>
+              <span>Wearables</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="java-applications-img">
+        <img src="logo-java.png" alt="Aplicações Java no mundo" />
+        <p class="img-caption">Java está presente em praticamente todos os setores da economia digital</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       SEÇÃO 6 — EVOLUÇÃO
+       ===================================================== -->
+  <section id="evolucao" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06</span>
+        <h2 class="section-title">Evolução do Java</h2>
+        <p class="section-subtitle">30 anos de inovação contínua — das versões clássicas ao Java moderno</p>
+      </div>
+
+      <!-- Gráfico de adoção das versões -->
+      <div class="chart-container">
+        <h3 class="subsection-title">ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤAdoção das Versões Java em Produção (2024)</h3>
+        <canvas id="versionChart" height="100"></canvas>
+      </div>
+
+      <!-- Tabela de versões marcantes -->
+      <div class="versions-section">
+        <h3 class="subsection-title">Versões Marcantes</h3>
+        <div class="versions-grid">
+
+          <div class="version-card">
+            <div class="version-number">Java 1.0</div>
+            <div class="version-year">1996</div>
+            <h4>O Início</h4>
+            <p>Primeira versão pública. Introduziu os Applets Java para navegadores, JVM, AWT (interface gráfica) e as bibliotecas fundamentais.</p>
+          </div>
+
+          <div class="version-card">
+            <div class="version-number">Java 1.2</div>
+            <div class="version-year">1998</div>
+            <h4>Java 2 Platform</h4>
+            <p>Divisão em J2SE, J2EE e J2ME. Introdução do Swing (GUI), Collections Framework e JIT Compiler.</p>
+          </div>
+
+          <div class="version-card">
+            <div class="version-number">Java 5</div>
+            <div class="version-year">2004</div>
+            <h4>Generics &amp; Annotations</h4>
+            <p>Uma das maiores atualizações: Generics, Annotations, Autoboxing, Enums e o enhanced for-loop transformaram a forma de programar em Java.</p>
+          </div>
+
+          <div class="version-card version-card--lts">
+            <div class="version-number">Java 8 LTS</div>
+            <div class="version-year">2014</div>
+            <h4>🌟 Revolução Funcional</h4>
+            <p><strong>Lambda Expressions</strong>, <strong>Stream API</strong>, <strong>Optional</strong> e a nova Date/Time API modernizaram completamente o estilo de programação Java. Ainda hoje é a versão mais usada em legado.</p>
+          </div>
+
+          <div class="version-card version-card--lts">
+            <div class="version-number">Java 11 LTS</div>
+            <div class="version-year">2018</div>
+            <h4>Novo Modelo de Suporte</h4>
+            <p>Primeira versão LTS após o novo ciclo semestral. Remoção dos Applets, novo HTTP Client, inferência de tipo em lambdas e melhorias de performance.</p>
+          </div>
+
+          <div class="version-card version-card--lts">
+            <div class="version-number">Java 17 LTS</div>
+            <div class="version-year">2021</div>
+            <h4>Sealed Classes &amp; Records</h4>
+            <p><strong>Records</strong> (classes imutáveis concisas), <strong>Sealed Classes</strong>, <strong>Pattern Matching</strong> para instanceof e melhorias no switch. Tornou-se a versão LTS mais adotada.</p>
+          </div>
+
+          <div class="version-card version-card--lts version-card--current">
+            <div class="version-number">Java 21 LTS</div>
+            <div class="version-year">2023</div>
+            <h4>🚀 Virtual Threads</h4>
+            <p><strong>Virtual Threads</strong> (Project Loom) revolucionam a concorrência, permitindo milhões de threads leves. <strong>Record Patterns</strong>, <strong>Sequenced Collections</strong> e melhorias massivas de performance.</p>
+          </div>
+
+          <div class="version-card version-card--future">
+            <div class="version-number">Java 25 LTS</div>
+            <div class="version-year">2025 ✦</div>
+            <h4>Project Valhalla</h4>
+            <p>Previsto para trazer <strong>Value Types</strong> (Project Valhalla), consolidando melhorias de memória e performance para tipos primitivos em estruturas de dados genéricas.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Gráfico de mercado de trabalho -->
+      <div class="chart-container">
+        <h3 class="subsection-title">ㅤㅤㅤㅤㅤㅤJava no Mercado de Trabalho — Salário Médio por Nível (Brasil, 2024)</h3>
+        <canvas id="salaryChart" height="100"></canvas>
+      </div>
+
+      <div class="market-info">
+        <div class="market-card">
+          <div class="market-icon">📈</div>
+          <h4>Demanda Alta</h4>
+          <p>Java consistentemente aparece entre as 3 linguagens mais demandadas em vagas de emprego no Brasil e no mundo, especialmente em empresas de grande porte.</p>
+        </div>
+        <div class="market-card">
+          <div class="market-icon">💰</div>
+          <h4>Salários Competitivos</h4>
+          <p>Desenvolvedores Java Sênior no Brasil recebem entre R$ 12.000 e R$ 25.000/mês. No exterior, salários chegam a US$ 150.000/ano.</p>
+        </div>
+        <div class="market-card">
+          <div class="market-icon">🌍</div>
+          <h4>Mercado Global</h4>
+          <p>Java é especialmente forte em Europa, EUA e Ásia. Empresas como SAP, IBM, Oracle e bancos globais são os maiores empregadores de desenvolvedores Java.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================
+       RODAPÉ — IDENTIFICAÇÃO DA EQUIPE
+       ===================================================== -->
+  <footer id="rodape">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <img src="logo-java.png" alt="Java Logo" />
+        <span>Java — Gigantes da Tecnologia</span>
+      </div>
+
+      <div class="footer-sections">
+        <div class="footer-section">
+          <h4>Projeto</h4>
+          <p>Projeto Prático — Gigantes da Tecnologia</p>
+          <p>Disciplina: Tecnologias Web</p>
+          <p>Tema: Linguagem de Programação Java</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Equipe</h4>
+          <!-- integrantes da equipe -->
+          <ul class="team-list">
+            <li>👨‍💻 Bryan Stacheski Bernardo</li>
+            <li>👩‍💻 Joao Pedro Netrebka</li>
+            <li>👨‍💻 Lucas Augusto Tachewiski</li>
+            <li>👩‍💻 Henrique Do Santos Lima Vieira</li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Fontes Oficiais</h4>
+          <ul class="sources-list">
+            <li><a href="https://www.oracle.com/java/" target="_blank">Oracle Java Official</a></li>
+            <li><a href="https://openjdk.org/" target="_blank">OpenJDK</a></li>
+            <li><a href="https://spring.io/" target="_blank">Spring Framework</a></li>
+            <li><a href="https://jakarta.ee/" target="_blank">Jakarta EE</a></li>
+            <li><a href="https://pt.wikipedia.org/wiki/Java_(linguagem_de_programa%C3%A7%C3%A3o)" target="_blank">Wikipedia — Java</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 — Projeto Acadêmico. Desenvolvido com HTML, CSS e JavaScript.</p>
+        <p>Java é uma marca registrada da Oracle Corporation.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       JAVASCRIPT — Interatividade e Gráficos
+       ===================================================== -->
+  <script src="script.js"></script>
+</body>
+</html>
